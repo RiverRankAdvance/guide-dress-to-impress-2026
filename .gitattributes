@@ -1,0 +1,6 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+# page-r25s-db5898
