@@ -1,0 +1,3 @@
+# runtime pins for guide-dress-to-impress-2026 (r25s-db5898)
+click>=8,<9
+# page-r25s-db5898
