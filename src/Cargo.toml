@@ -1,0 +1,7 @@
+[package]
+name = "guide_dress_to_impress_2026"
+version = "0.5.10"
+edition = "2021"
+
+[dependencies]
+# page-r25s-db5898
